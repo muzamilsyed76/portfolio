@@ -1,0 +1,42 @@
+export type Project = { slug: string; title: string; summary: string; categories: string[]; tech: string[]; github: string; demo?: string;
+  shots: { src: string; alt: string }[]; problem: string; solution: string; features: string[]; architecture: string; workflow: string[];
+  learning: string[]; limits: string[] };
+export const projects: Project[] = [
+ { slug: "over-heat-intelligence-ai", title: "Over Heat Intelligence AI",
+   summary: "Predictive maintenance platform that analyses machine sensor data to identify potential equipment failures.",
+   categories: ["Software Development","AI/ML","Data Science"],
+   tech: ["Python","Flask","Pandas","NumPy","Scikit-learn","SQLite","Random Forest","Logistic Regression","Isolation Forest"],
+   github: "https://github.com/muzamilsyed76/over-heat-intelligence-ai", shots: [
+  { src: "/images/projects/1-overview.png", alt: "Over Heat Intelligence AI overview dashboard" },
+  { src: "/images/projects/2-data-studio.png", alt: "Data studio for uploading and validating sensor data" },
+  { src: "/images/projects/3-machine-centre.png", alt: "Machine centre with machine profiles and history" },
+  { src: "/images/projects/4-live-monitoring.png", alt: "Live monitoring of machine sensor readings" },
+  { src: "/images/projects/5-ai-lab.png", alt: "AI lab for anomaly detection and failure risk prediction" },
+  { src: "/images/projects/6-operations.png", alt: "Operations page for alerts and maintenance management" },
+  { src: "/images/projects/7-reports.png", alt: "Reports and visualisation page" },
+  { src: "/images/projects/8-documentation.png", alt: "Project documentation page" },
+  { src: "/images/projects/9-mobile-overview.png", alt: "Mobile view of the overview page" },
+],
+   problem: "Unexpected equipment failures are costly. Temperature, vibration and voltage readings can carry early warning signs.",
+   solution: "A Flask application that validates uploaded sensor data and turns it into machine health insights. Anomaly detection flags readings that differ from the usual pattern. Failure prediction is a separate task that estimates failure risk with a supervised model. An anomaly does not always mean a failure.",
+   features: ["Sensor data upload and validation","Machine health dashboard","Anomaly detection","Machine monitoring","Failure risk prediction","Machine profiles and history","Alerts and maintenance management","Reports and visualisation"],
+   architecture: "Flask application with Pandas and NumPy for data handling, Scikit-learn models and a SQLite database.",
+   workflow: ["Upload sensor data","Validate and preprocess","Detect anomalies","Predict failure risk","Review alerts and reports"],
+   learning: [], limits: [] },
+ { slug: "algotrader", title: "AlgoTrader",
+   summary: "Flask application for simulated trading, strategy backtesting and portfolio analysis.",
+   categories: ["Software Development","Data Science"], tech: ["Python","Flask","SQL","SQLite"],
+   github: "https://github.com/muzamilsyed76/algotrader", shots: [
+  { src: "/images/projects/dashboard.png", alt: "AlgoTrader dashboard" },
+  { src: "/images/projects/paper-trading.png", alt: "Paper trading page using virtual funds" },
+  { src: "/images/projects/wallet.png", alt: "Virtual wallet page" },
+  { src: "/images/projects/home.png", alt: "AlgoTrader home page" },
+  { src: "/images/projects/loginsignup.png", alt: "AlgoTrader sign in and sign up page" },
+],
+   problem: "Trying a trading strategy with real money is risky.",
+   solution: "Paper trading uses virtual funds only, so strategies can be tried and backtested without real-money execution. Simulated market data is distinct from data supplied by a market data provider.",
+   features: ["Dashboard","Paper trading","Virtual wallet","Portfolio tracking","Trade history","Strategy backtesting","Market data integration"],
+   architecture: "Flask application backed by a SQLite database, with a market data source.",
+   workflow: ["Load market data","Test a strategy","Place paper trades","Track the portfolio"],
+   learning: [], limits: ["No real-money execution","Backtest or paper results do not guarantee trading performance"] },
+];
